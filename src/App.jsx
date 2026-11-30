@@ -1,12 +1,11 @@
 
-import HOCApp from "./recounciliation/HOCApp";
-import Input from "./recounciliation/input-focus";
-import Product from "./recounciliation/product";
+import PApp from "./usecontext/react-portal";
+import Count from "./usecontext/use-reducer";
 
 function App(){
   return(
     <>
-    <HOCApp/>
+    <PApp/>
     </>
   )
 }
